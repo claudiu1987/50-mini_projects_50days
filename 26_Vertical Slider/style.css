@@ -17,10 +17,12 @@ body {
   height: 100vh;
 }
 .left-slide {
+  position: absolute;
   height: 100%;
   width: 35%;
   top: 0;
   left: 0;
+  transition: transform 0.5s ease-in-out;
 }
 .left-slide > div {
   height: 100%;
@@ -42,6 +44,7 @@ body {
   top: 0;
   left: 35%;
   width: 65%;
+  transition: transform 0.5s ease-in-out;
 }
 .right-slide > div {
   background-repeat: no-repeat;
