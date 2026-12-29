@@ -28,7 +28,10 @@ sendBtn.addEventListener('click', (e) => {
 });
 
 function removeActive() {
-  for (let i = 0; i < ratings.length; i++) {
-    ratings[i].classList.remove('active');
-  }
+  // for (let i = 0; i < ratings.length; i++) {
+  // ratings[i].classList.remove('active');
+  // }
+  ratings.forEach((rating) => {
+    rating.classList.remove('active');
+  });
 }
